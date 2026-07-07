@@ -1,0 +1,21 @@
+
+> concesionario-ejemplo@0.1.0 dev E:\Trabajo\Freelance\GEC\Concesionarios\Web pages\concesionario-ejemplo
+> next dev
+
+▲ Next.js 16.2.10 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.211:3000
+✓ Ready in 336ms
+Creating turbopack project {
+  dir: 'E:\\Trabajo\\Freelance\\GEC\\Concesionarios\\Web pages\\concesionario-ejemplo',
+  testMode: true
+}
+
+ GET / 200 in 350ms (next.js: 118ms, application-code: 232ms)
+ GET /catalogo 200 in 76ms (next.js: 18ms, application-code: 58ms)
+ GET /vehiculo/volkswagen-amarok-v6-extreme-2024 200 in 403ms (next.js: 330ms, generate-params: 310ms, application-code: 73ms)
+ GET / 200 in 65ms (next.js: 2ms, application-code: 63ms)
+ GET /catalogo 200 in 45ms (next.js: 2ms, application-code: 43ms)
+ GET /vehiculo/volkswagen-amarok-v6-extreme-2024 200 in 49ms (next.js: 7ms, generate-params: 6ms, application-code: 42ms)
+[?25h
+ ELIFECYCLE  Command failed with exit code 1.
